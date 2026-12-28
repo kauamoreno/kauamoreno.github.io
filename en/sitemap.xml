@@ -2,172 +2,172 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/en/</loc>
+    <loc>https://kauamoreno.github.io/en/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/"
+                href="https://kauamoreno.github.io/en/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/"
+                href="https://kauamoreno.github.io/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/about/</loc>
+    <loc>https://kauamoreno.github.io/en/about/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/about/"
+                href="https://kauamoreno.github.io/en/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/sobre/"
+                href="https://kauamoreno.github.io/sobre/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/archives/</loc>
+    <loc>https://kauamoreno.github.io/en/archives/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/archives/"
+                href="https://kauamoreno.github.io/en/archives/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/archives/"
+                href="https://kauamoreno.github.io/archives/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/categories/</loc>
+    <loc>https://kauamoreno.github.io/en/categories/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/categories/"
+                href="https://kauamoreno.github.io/en/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/categories/"
+                href="https://kauamoreno.github.io/categories/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/categories/test/</loc>
+    <loc>https://kauamoreno.github.io/en/categories/test/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/categories/test/"
+                href="https://kauamoreno.github.io/en/categories/test/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/categories/test/"
+                href="https://kauamoreno.github.io/categories/test/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/tags/ctf/</loc>
+    <loc>https://kauamoreno.github.io/en/tags/ctf/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/tags/ctf/"
+                href="https://kauamoreno.github.io/en/tags/ctf/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/ctf/"
+                href="https://kauamoreno.github.io/tags/ctf/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/page/</loc>
+    <loc>https://kauamoreno.github.io/en/page/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/page/"
+                href="https://kauamoreno.github.io/en/page/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/page/"
+                href="https://kauamoreno.github.io/page/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/post/</loc>
+    <loc>https://kauamoreno.github.io/en/post/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/post/"
+                href="https://kauamoreno.github.io/en/post/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/post/"
+                href="https://kauamoreno.github.io/post/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/tags/</loc>
+    <loc>https://kauamoreno.github.io/en/tags/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/tags/"
+                href="https://kauamoreno.github.io/en/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/"
+                href="https://kauamoreno.github.io/tags/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/p/the-return-of-bislacha/</loc>
+    <loc>https://kauamoreno.github.io/en/p/the-return-of-bislacha/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/p/the-return-of-bislacha/"
+                href="https://kauamoreno.github.io/en/p/the-return-of-bislacha/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/p/o-retorno-do-bislacha/"
+                href="https://kauamoreno.github.io/p/o-retorno-do-bislacha/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/tags/write-up/</loc>
+    <loc>https://kauamoreno.github.io/en/tags/write-up/</loc>
     <lastmod>2025-11-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/tags/write-up/"
+                href="https://kauamoreno.github.io/en/tags/write-up/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/write-up/"
+                href="https://kauamoreno.github.io/tags/write-up/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/p/patch/</loc>
+    <loc>https://kauamoreno.github.io/en/p/patch/</loc>
     <lastmod>2025-11-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/p/patch/"
+                href="https://kauamoreno.github.io/en/p/patch/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/p/patch/"
+                href="https://kauamoreno.github.io/p/patch/"
                 />
   </url><url>
-    <loc>http://localhost:1313/en/search/</loc>
+    <loc>https://kauamoreno.github.io/en/search/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/en/search/"
+                href="https://kauamoreno.github.io/en/search/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/search/"
+                href="https://kauamoreno.github.io/search/"
                 />
   </url>
 </urlset>
