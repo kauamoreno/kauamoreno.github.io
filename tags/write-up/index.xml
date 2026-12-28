@@ -2,28 +2,28 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Write-Up on Moreno&#39;s Blog</title>
-        <link>https://kauamoreno.dev/tags/write-up/</link>
+        <link>http://localhost:1313/tags/write-up/</link>
         <description>Recent content in Write-Up on Moreno&#39;s Blog</description>
         <generator>Hugo -- gohugo.io</generator>
-        <language>en</language>
+        <language>en-us</language>
         <copyright>Kauã Moreno</copyright>
-        <lastBuildDate>Fri, 21 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://kauamoreno.dev/tags/write-up/index.xml" rel="self" type="application/rss+xml" /><item>
-        <title>The Return of Bislacha</title>
-        <link>https://kauamoreno.dev/p/the-return-of-bislacha/</link>
+        <lastBuildDate>Fri, 21 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/write-up/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>O retorno do Bislacha</title>
+        <link>http://localhost:1313/p/o-retorno-do-bislacha/</link>
         <pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
         
-        <guid>https://kauamoreno.dev/p/the-return-of-bislacha/</guid>
-        <description>&lt;img src="https://kauamoreno.dev/p/the-return-of-bislacha/cover.jpg" alt="Featured image of post The Return of Bislacha" /&gt;&lt;h2 id=&#34;objective&#34;&gt;Objective
-&lt;/h2&gt;&lt;p&gt;The goal of this challenge was to perform reconnaissance, analyze files (steganography/strings), decode credentials, and exploit a weak access control to achieve privilege escalation.&lt;/p&gt;
-&lt;h2 id=&#34;solution&#34;&gt;Solution
-&lt;/h2&gt;&lt;h3 id=&#34;performing-reconnaissance&#34;&gt;Performing reconnaissance
-&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/reconhecimento.png&#34;
+        <guid>http://localhost:1313/p/o-retorno-do-bislacha/</guid>
+        <description>&lt;img src="http://localhost:1313/p/o-retorno-do-bislacha/cover.jpg" alt="Featured image of post O retorno do Bislacha" /&gt;&lt;h2 id=&#34;objetivo&#34;&gt;Objetivo
+&lt;/h2&gt;&lt;p&gt;O objetivo do desafio foi realizar reconhecimento, analisar arquivos (esteganografia/strings), decodificar credenciais e explorar um controle de acesso fraco para escalonamento de privilégios.&lt;/p&gt;
+&lt;h2 id=&#34;solução&#34;&gt;Solução
+&lt;/h2&gt;&lt;h3 id=&#34;fazendo-o-reconhecimento&#34;&gt;Fazendo o reconhecimento
+&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/reconhecimento.png&#34;
 	width=&#34;1920&#34;
 	height=&#34;446&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/reconhecimento_hu_3bd5939bc644c5aa.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/reconhecimento_hu_b874b8c3ca9067cd.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/reconhecimento_hu_905c6352cba44569.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/reconhecimento_hu_78a1276eaeefe6c7.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Reconnaissance&#34;
+		alt=&#34;Reconhecimento&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -31,13 +31,12 @@
 		data-flex-basis=&#34;1033px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;At first glance, the site contains only two tabs: &lt;strong&gt;Home&lt;/strong&gt; and &lt;strong&gt;Login&lt;/strong&gt;. The Home tab redirects to the Login tab. I inspected the HTML and the browser console, and nothing unusual appeared.&lt;/p&gt;
-&lt;p&gt;To test the login system, I started with a simple SQL Injection test: &lt;code&gt;&#39; OR 1=1 --&lt;/code&gt;.&lt;br&gt;
-The system returned &lt;code&gt;Incorrect username and/or password&lt;/code&gt;, suggesting there was no trivial SQL vulnerability in the login route.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/request.png&#34;
+&lt;p&gt;O site, à primeira vista, contém apenas duas abas: &lt;strong&gt;Home&lt;/strong&gt; e &lt;strong&gt;Login&lt;/strong&gt;. A aba Home redireciona para a aba Login. Inspecionei o HTML e o console do navegador e nada de anormal apareceu.
+Para testar o funcionamento do sistema de login, iniciei com um teste de SQL Injection simples: &lt;code&gt;&#39; OR 1=1 --&lt;/code&gt;. O sistema retornou &lt;code&gt;Login e/ou senha incorretos&lt;/code&gt;, sugerindo que não havia uma vulnerabilidade SQL trivial na rota de login.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/request.png&#34;
 	width=&#34;277&#34;
 	height=&#34;169&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/request_hu_86599f2bc399c1d5.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/request_hu_3d274f13e6757a38.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/request_hu_9432d62d22f64684.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/request_hu_39b86c653a6c8350.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;Request&#34;
@@ -48,18 +47,18 @@ The system returned &lt;code&gt;Incorrect username and/or password&lt;/code&gt;,
 		data-flex-basis=&#34;393px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;Looking more closely at the page, I noticed a small text on the logo:&lt;/p&gt;
+&lt;p&gt;Ao examinar melhor a página, reparei em um pequeno texto no logo:&lt;/p&gt;
 &lt;center&gt;
-    &lt;img src=&#34;img/logo.png&#34; width=&#34;300&#34;&gt;
-    &lt;img src=&#34;img/texto-logo.png&#34; width=&#34;150&#34;&gt;
+    &lt;img src=&#34;http://localhost:1313/p/the-return-of-bislacha/img/logo.png&#34; width=&#34;300&#34;&gt;
+    &lt;img src=&#34;http://localhost:1313/p/the-return-of-bislacha/img/texto-logo.png&#34; width=&#34;150&#34;&gt;
 &lt;/center&gt;
-&lt;p&gt;This text pointed to a directory/file on the site that served an image.&lt;/p&gt;
-&lt;h3 id=&#34;analyzing-the-image&#34;&gt;Analyzing the image
-&lt;/h3&gt;&lt;p&gt;I downloaded the image and searched for readable strings (using &lt;code&gt;strings&lt;/code&gt;). The image appeared to be a black background, but inside the strings I found data resembling encoded credentials.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/hexedit-login.png&#34;
+&lt;p&gt;Esse texto apontava para um diretório/arquivo do site que carregava uma imagem.&lt;/p&gt;
+&lt;h3 id=&#34;analisando-a-imagem&#34;&gt;Analisando a imagem
+&lt;/h3&gt;&lt;p&gt;Baixei a imagem e procurei por strings legíveis (com &lt;code&gt;strings&lt;/code&gt;). A imagem aparentava ser um fundo preto, mas nas strings encontrei dados que lembravam credenciais codificadas.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/hexedit-login.png&#34;
 	width=&#34;699&#34;
 	height=&#34;227&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/hexedit-login_hu_b36397e608a9c685.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/hexedit-login_hu_92eb3e2f9187647a.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/hexedit-login_hu_9970e9425560513b.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/hexedit-login_hu_62b87e75542092c9.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;Hexedit Login&#34;
@@ -70,22 +69,22 @@ The system returned &lt;code&gt;Incorrect username and/or password&lt;/code&gt;,
 		data-flex-basis=&#34;739px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;Returning to the login page, I tried the credentials found and clicked login, but again received &lt;code&gt;Incorrect username and/or password&lt;/code&gt;.&lt;br&gt;
-Looking more carefully, it became clear that both the username and password were encoded in &lt;strong&gt;Base64&lt;/strong&gt; — a strong indicator being the &lt;code&gt;=&lt;/code&gt; at the end.&lt;/p&gt;
-&lt;p&gt;Decoding both using CyberChef, we get:&lt;/p&gt;
+&lt;p&gt;Voltando à pagina de login, colocando as credencias encontradas e clicando em login, a mensagem &lt;code&gt;Login e/ou senha incorretos&lt;/code&gt; é retornada.
+Analisando um pouco melhor, percebe-se que o login e a senha foram codificados em &lt;strong&gt;Base64&lt;/strong&gt; um forte indicativo é o final &lt;code&gt;=&lt;/code&gt; característico
+Decodificando ambos com uso do CyberChef chegamos em:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Username:&lt;/strong&gt; bislacha&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Password:&lt;/strong&gt; bislachamuitofoda12345&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Login:&lt;/strong&gt; bislacha&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Senha:&lt;/strong&gt; bislachamuitofoda12345&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;With the correct credentials, the login was now successful.&lt;/p&gt;
-&lt;h3 id=&#34;access&#34;&gt;Access
-&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/logado.png&#34;
+&lt;p&gt;Com as credenciais corretas, agora o login foi um sucesso.&lt;/p&gt;
+&lt;h3 id=&#34;acesso&#34;&gt;Acesso
+&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/logado.png&#34;
 	width=&#34;872&#34;
 	height=&#34;389&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/logado_hu_1e2a8f11e2e22e46.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/logado_hu_55277c56285b6463.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/logado_hu_173eb52ed37e87bc.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/logado_hu_bd1fe9ade118288.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Logged In&#34;
+		alt=&#34;Logado&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -93,11 +92,11 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;537px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;After logging in, a new tab called &lt;strong&gt;Members&lt;/strong&gt; became available. There, I saw a list of current and former members; I focused on the authenticated user (Bislacha).&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/bislacha.png&#34;
+&lt;p&gt;Após entrar, uma nova aba chamada &lt;strong&gt;Membros&lt;/strong&gt; foi disponibilizada. Nela vi uma listagem de membros atuais e ex-membros; foquei no usuário autenticado (Bislacha).&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/bislacha.png&#34;
 	width=&#34;424&#34;
 	height=&#34;103&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/bislacha_hu_c009bb17cd1c590f.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/bislacha_hu_56f88a00df454c3e.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/bislacha_hu_cdff5c6e3d6e12d2.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/bislacha_hu_89ab306998aba2e5.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;Bislacha&#34;
@@ -108,12 +107,12 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;987px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;Instead of the nickname, we can see another Base64 string; decoding it yields: &lt;code&gt;panel.php&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;No lugar de seu apelido podemos ver que se trata de uma base64 novamente, e decodificando temos: &lt;code&gt;panel.php&lt;/code&gt;&lt;/p&gt;
 &lt;h3 id=&#34;panelphp&#34;&gt;Panel.php
-&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/panel.png&#34;
+&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/panel.png&#34;
 	width=&#34;890&#34;
 	height=&#34;399&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/panel_hu_eb4ea0aefe992d0e.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/panel_hu_d0c10f4be7272ac1.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/panel_hu_237cb0bc3b2be164.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/panel_hu_8efcb3e9b135775a.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;Panel&#34;
@@ -124,12 +123,12 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;535px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;Accessing &lt;code&gt;/panel.php&lt;/code&gt;, I was informed that the account was logged in but not an admin. This indicates that an administrative panel exists and is protected by access control — meaning privilege escalation was likely possible.&lt;/p&gt;
-&lt;h3 id=&#34;privilege-escalation&#34;&gt;Privilege escalation
-&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/cookies.png&#34;
+&lt;p&gt;Ao acessar &lt;code&gt;/panel.php&lt;/code&gt; fui informado de que a conta estava logada, mas não era admin. Isso indica que existe um painel administrativo protegido por controle de acesso, ou seja, havia potencial para escalonamento de privilégio.&lt;/p&gt;
+&lt;h3 id=&#34;escalonamento-de-privilégio&#34;&gt;Escalonamento de privilégio
+&lt;/h3&gt;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/cookies.png&#34;
 	width=&#34;517&#34;
 	height=&#34;173&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/cookies_hu_4265a50050d32d3f.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/cookies_hu_de9b4752a804db96.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/cookies_hu_9a203e32dd0dde1a.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/cookies_hu_9e435ac4eb78df2b.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;Cookies&#34;
@@ -140,19 +139,19 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;717px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;Inspecting the stored cookies, I found the fields &lt;code&gt;login&lt;/code&gt; and &lt;code&gt;user&lt;/code&gt; with their corresponding values. They were again Base64-encoded. Decoding them, we have:&lt;/p&gt;
+&lt;p&gt;Inspecionando os Cookies armazenados podemos achar os campos &lt;code&gt;login&lt;/code&gt; e &lt;code&gt;user&lt;/code&gt; com seus respectivos valores, e percebemos se tratar novamente de uma base64, decodificando ambos, ficamos:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;login:&lt;/strong&gt; bislacha&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;user:&lt;/strong&gt; member&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Since the system stores user roles in Base64 and we need to escalate to &lt;code&gt;admin&lt;/code&gt;, I replaced the current user value with &lt;code&gt;YWRtaW4=&lt;/code&gt; (the Base64 for &lt;code&gt;admin&lt;/code&gt;) and refreshed the page.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/resolucao.png&#34;
+&lt;p&gt;Ou seja, o sistema armazena os tipos de usuario em base64, como  precisamos escalar para &lt;code&gt;admin&lt;/code&gt;, eu troco o atual user por &lt;code&gt;YWRtaW4=&lt;/code&gt;, sua versão codificada e recarrego a pagina.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/resolucao.png&#34;
 	width=&#34;940&#34;
 	height=&#34;386&#34;
-	srcset=&#34;https://kauamoreno.dev/p/the-return-of-bislacha/img/resolucao_hu_ee17fee683cb0fdb.png 480w, https://kauamoreno.dev/p/the-return-of-bislacha/img/resolucao_hu_9ee23f3ff26343ec.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/o-retorno-do-bislacha/img/resolucao_hu_fc4162e5fbfc4f03.png 480w, http://localhost:1313/p/o-retorno-do-bislacha/img/resolucao_hu_bc0b94157656e029.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Resolution&#34;
+		alt=&#34;Resolução&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -160,30 +159,30 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;584px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;After refreshing the page, the interface switched to the administrator version, and the challenge flag was displayed.&lt;/p&gt;
+&lt;p&gt;Após recarregar a página, a interface mudou para a versão de administrador e a flag do desafio foi exibida&lt;/p&gt;
 </description>
         </item>
         <item>
         <title>Patch</title>
-        <link>https://kauamoreno.dev/p/patch/</link>
+        <link>http://localhost:1313/p/patch/</link>
         <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
         
-        <guid>https://kauamoreno.dev/p/patch/</guid>
-        <description>&lt;img src="https://kauamoreno.dev/p/patch/banner.jpeg" alt="Featured image of post Patch" /&gt;&lt;h2 id=&#34;statement&#34;&gt;Statement
-&lt;/h2&gt;&lt;p&gt;Do you know how to make a patch?&lt;/p&gt;
-&lt;p&gt;👉 &lt;a class=&#34;link&#34; href=&#34;files/patch&#34; &gt;Click to download the patch file&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id=&#34;objective&#34;&gt;Objective
-&lt;/h2&gt;&lt;p&gt;The goal of this challenge was to locate and analyze the functions inside the &lt;code&gt;patch&lt;/code&gt; file to identify the routine responsible for generating the flag.&lt;/p&gt;
-&lt;h2 id=&#34;solution&#34;&gt;Solution
-&lt;/h2&gt;&lt;h3 id=&#34;metadata&#34;&gt;Metadata
-&lt;/h3&gt;&lt;p&gt;I checked the binary’s metadata looking for hints or inconsistencies; I didn’t find anything relevant.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/metadados.png&#34;
+        <guid>http://localhost:1313/p/patch/</guid>
+        <description>&lt;img src="http://localhost:1313/p/patch/banner.jpeg" alt="Featured image of post Patch" /&gt;&lt;h2 id=&#34;enunciado&#34;&gt;Enunciado
+&lt;/h2&gt;&lt;p&gt;Você sabe como faz um patch?&lt;/p&gt;
+&lt;p&gt;👉 &lt;a class=&#34;link&#34; href=&#34;http://localhost:1313/p/patch/files/patch&#34; &gt;Clique para baixar o arquivo patch&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;objetivo&#34;&gt;Objetivo
+&lt;/h2&gt;&lt;p&gt;O objetivo deste desafio era localizar e analisar as funções do arquivo &lt;code&gt;patch&lt;/code&gt; para identificar a rotina responsável pela geração da flag.&lt;/p&gt;
+&lt;h2 id=&#34;solução&#34;&gt;Solução
+&lt;/h2&gt;&lt;h3 id=&#34;metadados&#34;&gt;Metadados
+&lt;/h3&gt;&lt;p&gt;Verifiquei os metadados do binário em busca de dicas ou incongruências; não encontrei nada relevante.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/metadados.png&#34;
 	width=&#34;822&#34;
 	height=&#34;434&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/metadados_hu_484e9cf321de87ee.png 480w, https://kauamoreno.dev/p/patch/img/metadados_hu_261d30b63137a2e7.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/metadados_hu_dbdd6c278e54096c.png 480w, http://localhost:1313/p/patch/img/metadados_hu_d5952d1e23ac32d8.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Metadata&#34;
+		alt=&#34;Metadados&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -191,12 +190,12 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;454px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;h3 id=&#34;readable-strings&#34;&gt;Readable strings
-&lt;/h3&gt;&lt;p&gt;I listed all readable strings from the file searching for clues. I found a sentence and two words that didn’t point directly to the flag. The only obvious connection was between “defeat” and the string “Better luck next time”.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/string-input.png&#34;
+&lt;h3 id=&#34;strings-legíveis&#34;&gt;Strings legíveis
+&lt;/h3&gt;&lt;p&gt;Listei as strings legíveis do arquivo para procurar pistas. Encontrei uma frase e duas palavras que não apontavam diretamente para a flag. A única associação óbvia foi entre “derrota” e a string “Boa sorte da próxima”.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/string-input.png&#34;
 	width=&#34;192&#34;
 	height=&#34;31&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/string-input_hu_a79e4d57d5903966.png 480w, https://kauamoreno.dev/p/patch/img/string-input_hu_b212e5d4138dae6d.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/string-input_hu_bebe580b9c98a5d6.png 480w, http://localhost:1313/p/patch/img/string-input_hu_a4ca77d28b2b8b1f.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;Strings Input&#34;
@@ -207,10 +206,10 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;1486px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/string-output.png&#34;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/string-output.png&#34;
 	width=&#34;368&#34;
 	height=&#34;436&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/string-output_hu_72f3d2a224b36921.png 480w, https://kauamoreno.dev/p/patch/img/string-output_hu_8f64b3b2bf2e03cb.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/string-output_hu_4e9ed37002654ab1.png 480w, http://localhost:1313/p/patch/img/string-output_hu_bad71512a1c03007.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
 		alt=&#34;Strings Output&#34;
@@ -221,15 +220,15 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;202px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;h3 id=&#34;checking-the-programs-functions&#34;&gt;Checking the program’s functions
-&lt;/h3&gt;&lt;p&gt;While reviewing the program’s functions, it became clear that the words found in the strings were part of the program flow. This suggested that the functions &lt;code&gt;derrota()&lt;/code&gt; (defeat) and &lt;code&gt;vitoria()&lt;/code&gt; (victory) would be relevant, and that &lt;code&gt;vitoria()&lt;/code&gt; would likely return the flag.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/funcoes-input.png&#34;
+&lt;h3 id=&#34;verificando-as-funções-do-programa&#34;&gt;Verificando as funções do programa
+&lt;/h3&gt;&lt;p&gt;Ao revisar as funções do programa, ficou claro que as palavras encontradas nas strings faziam parte do fluxo do código. Isso sugeriu que as funções &lt;code&gt;derrota()&lt;/code&gt; e &lt;code&gt;vitoria()&lt;/code&gt; seriam relevantes, provavelmente &lt;code&gt;vitoria()&lt;/code&gt; retornaria a flag.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/funcoes-input.png&#34;
 	width=&#34;218&#34;
 	height=&#34;32&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/funcoes-input_hu_a1fd65fafa0e2d9.png 480w, https://kauamoreno.dev/p/patch/img/funcoes-input_hu_4190cd3ffd2ea512.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/funcoes-input_hu_e0ca48e5f9222db0.png 480w, http://localhost:1313/p/patch/img/funcoes-input_hu_53053fde53897ebe.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Functions Input&#34;
+		alt=&#34;Funções Input&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -237,13 +236,13 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;1635px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/funcoes-output.png&#34;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/funcoes-output.png&#34;
 	width=&#34;396&#34;
 	height=&#34;327&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/funcoes-output_hu_c7c54071bc0cafcd.png 480w, https://kauamoreno.dev/p/patch/img/funcoes-output_hu_f5c077c17782b788.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/funcoes-output_hu_bf5398565823a23f.png 480w, http://localhost:1313/p/patch/img/funcoes-output_hu_dbe897843e36657b.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Functions Output&#34;
+		alt=&#34;Funções Output&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -251,15 +250,15 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;290px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;h3 id=&#34;executing-the-functions&#34;&gt;Executing the functions
-&lt;/h3&gt;&lt;p&gt;Initially, I tried running the functions in debug mode but received a permission error. After adjusting the permissions/environment (allowing debugging/execution), I was able to call the functions.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/executa-erro.png&#34;
+&lt;h3 id=&#34;executando-as-funções&#34;&gt;Executando as funções
+&lt;/h3&gt;&lt;p&gt;Inicialmente tentei executar as funções em modo de debug, mas recebi um erro por falta de permissão. Após ajustar as permissões/ambiente (permitindo o debug/execução), consegui chamar as funções.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/executa-erro.png&#34;
 	width=&#34;913&#34;
 	height=&#34;379&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/executa-erro_hu_f3aa8ba1eef71d8f.png 480w, https://kauamoreno.dev/p/patch/img/executa-erro_hu_8833db9c69b9b56c.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/executa-erro_hu_fadeeb4d450d7fb8.png 480w, http://localhost:1313/p/patch/img/executa-erro_hu_316fb98e8a7993ef.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Execution Error&#34;
+		alt=&#34;Erro Execução&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -267,13 +266,13 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;578px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/ativa-permissao.png&#34;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/ativa-permissao.png&#34;
 	width=&#34;217&#34;
 	height=&#34;32&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/ativa-permissao_hu_d37033ce426856ce.png 480w, https://kauamoreno.dev/p/patch/img/ativa-permissao_hu_923d67408fdbca08.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/ativa-permissao_hu_4ca16c97d8213b85.png 480w, http://localhost:1313/p/patch/img/ativa-permissao_hu_c440fce3b3da5f5d.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Enable Permission&#34;
+		alt=&#34;Ativa Permissão&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -281,18 +280,18 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;1627px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;p&gt;I had to deal with an unknown return type; to work around this, I treated the return as &lt;code&gt;void&lt;/code&gt; temporarily to force execution. When running them:&lt;/p&gt;
+&lt;p&gt;Tive que lidar com o tipo de retorno desconhecido das funções; para contornar isso, tratei o retorno como &lt;code&gt;void&lt;/code&gt; temporariamente para forçar a execução. Ao executar:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;code&gt;derrota()&lt;/code&gt; printed the same sentence found in the readable strings;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;vitoria()&lt;/code&gt; returned the flag.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;derrota()&lt;/code&gt; imprimiu a mesma frase encontrada nas strings legíveis;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;vitoria()&lt;/code&gt; retornou a flag buscada.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/executa-sucesso.png&#34;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/executa-sucesso.png&#34;
 	width=&#34;924&#34;
 	height=&#34;215&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/executa-sucesso_hu_66d199d085cd1945.png 480w, https://kauamoreno.dev/p/patch/img/executa-sucesso_hu_38a57a4893eded94.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/executa-sucesso_hu_6ee7a3abf1b293b6.png 480w, http://localhost:1313/p/patch/img/executa-sucesso_hu_b418789bd9dbfbfa.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Successful Execution&#34;
+		alt=&#34;Execução Sucesso&#34;
 	
 	
 		class=&#34;gallery-image&#34; 
@@ -300,15 +299,15 @@ Looking more carefully, it became clear that both the username and password were
 		data-flex-basis=&#34;1031px&#34;
 	
 &gt;&lt;/p&gt;
-&lt;h3 id=&#34;interpretation--explanation&#34;&gt;Interpretation / explanation
-&lt;/h3&gt;&lt;p&gt;The function &lt;code&gt;derrota()&lt;/code&gt; simply returns the raw string stored inside the binary, which is why it was already visible in the readable strings. The &lt;code&gt;vitoria()&lt;/code&gt; function, however, appears to perform some decoding process on previously stored data; when this routine executes, the flag is revealed.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://kauamoreno.dev/p/patch/img/analise-funcao.png&#34;
+&lt;h3 id=&#34;interpretação--explicação&#34;&gt;Interpretação / explicação
+&lt;/h3&gt;&lt;p&gt;A função &lt;code&gt;derrota()&lt;/code&gt; apenas devolve a string armazenada &amp;ldquo;crua&amp;rdquo; no binário, por isso já aparecia listada nas strings legíveis. Já a função &lt;code&gt;vitoria()&lt;/code&gt; aparentemente realiza um processo de decodificação sobre um dado previamente armazenado; ao executar essa rotina, a flag é revelada.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;http://localhost:1313/p/patch/img/analise-funcao.png&#34;
 	width=&#34;1086&#34;
 	height=&#34;813&#34;
-	srcset=&#34;https://kauamoreno.dev/p/patch/img/analise-funcao_hu_9fcee4aa33a83cc2.png 480w, https://kauamoreno.dev/p/patch/img/analise-funcao_hu_546f88636662913d.png 1024w&#34;
+	srcset=&#34;http://localhost:1313/p/patch/img/analise-funcao_hu_5e470f0880650516.png 480w, http://localhost:1313/p/patch/img/analise-funcao_hu_4deef55cc06af3a2.png 1024w&#34;
 	loading=&#34;lazy&#34;
 	
-		alt=&#34;Function Analysis&#34;
+		alt=&#34;Análise da Função&#34;
 	
 	
 		class=&#34;gallery-image&#34; 

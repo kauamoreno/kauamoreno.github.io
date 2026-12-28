@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html lang="pt-br" dir="ltr">
-    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Write-up do desafio “Patch”, analisando strings, metadados e funções internas do binário até a execução da rotina que revela a flag.">
 <title>Patch</title>
 
-<link rel='canonical' href='https://kauamoreno.dev/pt-br/p/patch/'>
+<link rel='canonical' href='http://localhost:1313/pt-br/p/patch/'>
 
-<link rel="stylesheet" href="/scss/style.min.663803bebe609202d5b39d848f2d7c2dc8b598a2d879efa079fa88893d29c49c.css"><meta property='og:title' content="Patch">
+<link rel="stylesheet" href="/scss/style.min.cafceab80bd9c57d34a3bee9b2e67b69b7a7589ed7125f09789bb7326211e718.css"><meta property='og:title' content="Patch">
 <meta property='og:description' content="Write-up do desafio “Patch”, analisando strings, metadados e funções internas do binário até a execução da rotina que revela a flag.">
-<meta property='og:url' content='https://kauamoreno.dev/pt-br/p/patch/'>
+<meta property='og:url' content='http://localhost:1313/pt-br/p/patch/'>
 <meta property='og:site_name' content='Moreno&#39;s Blog'>
-<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='CTF' /><meta property='article:tag' content='Write-Up' /><meta property='article:published_time' content='2025-11-20T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2025-11-20T00:00:00&#43;00:00'/><meta property='og:image' content='https://kauamoreno.dev/p/patch/banner.jpeg' />
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='CTF' /><meta property='article:tag' content='Write-Up' /><meta property='article:published_time' content='2025-11-20T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2025-11-20T00:00:00&#43;00:00'/><meta property='og:image' content='http://localhost:1313/p/patch/banner.jpeg' />
 <meta name="twitter:title" content="Patch">
 <meta name="twitter:description" content="Write-up do desafio “Patch”, analisando strings, metadados e funções internas do binário até a execução da rotina que revela a flag."><meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content='https://kauamoreno.dev/p/patch/banner.jpeg' />
+    <meta name="twitter:image" content='http://localhost:1313/p/patch/banner.jpeg' />
     <link rel="shortcut icon" href="/favicon.ico" />
 
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFE91XY591"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -73,7 +73,7 @@
                     
                     
                         
-                        <img src="/img/avatar1_hu_5bc485d3fd6bac12.png" width="300"
+                        <img src="/img/avatar1_hu_d90b0b0431cbd18b.png" width="300"
                             height="300" class="site-logo" loading="lazy" alt="Avatar">
                     
                 
@@ -228,9 +228,9 @@
 
                             <select name="language" title="language" onchange="window.location.href = this.selectedOptions[0].value">
                                 
-                                    <option value="https://kauamoreno.dev/" >English</option>
+                                    <option value="http://localhost:1313/" >English</option>
                                 
-                                    <option value="https://kauamoreno.dev/pt-br/" selected>Português (Brasil)</option>
+                                    <option value="http://localhost:1313/pt-br/" selected>Português (Brasil)</option>
                                 
                             </select>
                         </li>
@@ -311,8 +311,8 @@
     <header class="article-header">
         <div class="article-image">
             <a href="/pt-br/p/patch/">
-                <img src="/p/patch/banner_hu_add11a9cf13e3b33.jpeg"
-                        srcset="/p/patch/banner_hu_add11a9cf13e3b33.jpeg 800w, /p/patch/banner_hu_b3fdf91b9f9f1d80.jpeg 1600w"
+                <img src="/p/patch/banner_hu_faa16c91a7f900b8.jpeg"
+                        srcset="/p/patch/banner_hu_faa16c91a7f900b8.jpeg 800w, /p/patch/banner_hu_cfe4cbdfd06766cd.jpeg 1600w"
                         width="800" 
                         height="468" 
                         loading="lazy"
@@ -326,7 +326,7 @@
     
     <header class="article-category">
         
-            <a href="/pt-br/categories/ctf/" style="background-color: #2a9d8f; color: #fff;">
+            <a href="/pt-br/categories/test/" style="background-color: #2a9d8f; color: #fff;">
                 CTF
             </a>
         
@@ -398,7 +398,7 @@
 
             <div>
                 
-                    <a href="https://kauamoreno.dev/p/patch/" class="link">English</a>
+                    <a href="http://localhost:1313/p/patch/" class="link">English</a>
                 
             </div>
         </footer>
@@ -421,7 +421,7 @@
 <p><img src="/p/patch/img/metadados.png"
 	width="822"
 	height="434"
-	srcset="/p/patch/img/metadados_hu_484e9cf321de87ee.png 480w, /p/patch/img/metadados_hu_261d30b63137a2e7.png 1024w"
+	srcset="/p/patch/img/metadados_hu_dbdd6c278e54096c.png 480w, /p/patch/img/metadados_hu_d5952d1e23ac32d8.png 1024w"
 	loading="lazy"
 	
 		alt="Metadados"
@@ -437,7 +437,7 @@
 <p><img src="/p/patch/img/string-input.png"
 	width="192"
 	height="31"
-	srcset="/p/patch/img/string-input_hu_a79e4d57d5903966.png 480w, /p/patch/img/string-input_hu_b212e5d4138dae6d.png 1024w"
+	srcset="/p/patch/img/string-input_hu_bebe580b9c98a5d6.png 480w, /p/patch/img/string-input_hu_a4ca77d28b2b8b1f.png 1024w"
 	loading="lazy"
 	
 		alt="Strings Input"
@@ -451,7 +451,7 @@
 <p><img src="/p/patch/img/string-output.png"
 	width="368"
 	height="436"
-	srcset="/p/patch/img/string-output_hu_72f3d2a224b36921.png 480w, /p/patch/img/string-output_hu_8f64b3b2bf2e03cb.png 1024w"
+	srcset="/p/patch/img/string-output_hu_4e9ed37002654ab1.png 480w, /p/patch/img/string-output_hu_bad71512a1c03007.png 1024w"
 	loading="lazy"
 	
 		alt="Strings Output"
@@ -467,7 +467,7 @@
 <p><img src="/p/patch/img/funcoes-input.png"
 	width="218"
 	height="32"
-	srcset="/p/patch/img/funcoes-input_hu_a1fd65fafa0e2d9.png 480w, /p/patch/img/funcoes-input_hu_4190cd3ffd2ea512.png 1024w"
+	srcset="/p/patch/img/funcoes-input_hu_e0ca48e5f9222db0.png 480w, /p/patch/img/funcoes-input_hu_53053fde53897ebe.png 1024w"
 	loading="lazy"
 	
 		alt="Funções Input"
@@ -481,7 +481,7 @@
 <p><img src="/p/patch/img/funcoes-output.png"
 	width="396"
 	height="327"
-	srcset="/p/patch/img/funcoes-output_hu_c7c54071bc0cafcd.png 480w, /p/patch/img/funcoes-output_hu_f5c077c17782b788.png 1024w"
+	srcset="/p/patch/img/funcoes-output_hu_bf5398565823a23f.png 480w, /p/patch/img/funcoes-output_hu_dbe897843e36657b.png 1024w"
 	loading="lazy"
 	
 		alt="Funções Output"
@@ -497,7 +497,7 @@
 <p><img src="/p/patch/img/executa-erro.png"
 	width="913"
 	height="379"
-	srcset="/p/patch/img/executa-erro_hu_f3aa8ba1eef71d8f.png 480w, /p/patch/img/executa-erro_hu_8833db9c69b9b56c.png 1024w"
+	srcset="/p/patch/img/executa-erro_hu_fadeeb4d450d7fb8.png 480w, /p/patch/img/executa-erro_hu_316fb98e8a7993ef.png 1024w"
 	loading="lazy"
 	
 		alt="Erro Execução"
@@ -511,7 +511,7 @@
 <p><img src="/p/patch/img/ativa-permissao.png"
 	width="217"
 	height="32"
-	srcset="/p/patch/img/ativa-permissao_hu_d37033ce426856ce.png 480w, /p/patch/img/ativa-permissao_hu_923d67408fdbca08.png 1024w"
+	srcset="/p/patch/img/ativa-permissao_hu_4ca16c97d8213b85.png 480w, /p/patch/img/ativa-permissao_hu_c440fce3b3da5f5d.png 1024w"
 	loading="lazy"
 	
 		alt="Ativa Permissão"
@@ -530,7 +530,7 @@
 <p><img src="/p/patch/img/executa-sucesso.png"
 	width="924"
 	height="215"
-	srcset="/p/patch/img/executa-sucesso_hu_66d199d085cd1945.png 480w, /p/patch/img/executa-sucesso_hu_38a57a4893eded94.png 1024w"
+	srcset="/p/patch/img/executa-sucesso_hu_6ee7a3abf1b293b6.png 480w, /p/patch/img/executa-sucesso_hu_b418789bd9dbfbfa.png 1024w"
 	loading="lazy"
 	
 		alt="Execução Sucesso"
@@ -546,7 +546,7 @@
 <p><img src="/p/patch/img/analise-funcao.png"
 	width="1086"
 	height="813"
-	srcset="/p/patch/img/analise-funcao_hu_9fcee4aa33a83cc2.png 480w, /p/patch/img/analise-funcao_hu_546f88636662913d.png 1024w"
+	srcset="/p/patch/img/analise-funcao_hu_5e470f0880650516.png 480w, /p/patch/img/analise-funcao_hu_4deef55cc06af3a2.png 1024w"
 	loading="lazy"
 	
 		alt="Análise da Função"
@@ -605,7 +605,7 @@
         
         
             <div class="article-image">
-                <img src="/p/the-return-of-bislacha/cover.cbda9aed12764e668f2b8a98af865fe3_hu_f47e9ff95a143cf6.jpg" 
+                <img src="/p/the-return-of-bislacha/cover.cbda9aed12764e668f2b8a98af865fe3_hu_2906ebd9a7b35333.jpg" 
                         width="250" 
                         height="150" 
                         loading="lazy"
@@ -636,7 +636,9 @@
     <section class="copyright">
         &copy; 
         
-        2025 Kauã Moreno
+            2025 - 
+        
+        2026 Kauã Moreno
     </section>
     
     <section class="powerby">
@@ -730,7 +732,7 @@
                 src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
                 
                 >
-            </script><script type="text/javascript" src="/ts/main.a02c933ad9b14187a1ea5d0ed52828310c07adb8b29cea437158f0b49213e852.js" defer></script>
+            </script><script type="text/javascript" src="/ts/main.1214711cc740c5a16b52a90b8f7098ae7bb8c58ebd7793dd6bc648331ec8437f.js" defer></script>
 <script>
     (function () {
         const customFont = document.createElement('link');

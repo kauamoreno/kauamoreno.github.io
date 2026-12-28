@@ -1,25 +1,25 @@
 <!DOCTYPE html>
 <html lang="pt-br" dir="ltr">
-    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset='utf-8'>
 <meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Write-up do desafio envolvendo análise de imagem, decodificação Base64, exploração de controle de acesso e escalonamento de privilégios até o painel administrativo.">
 <title>O retorno do Bislacha</title>
 
-<link rel='canonical' href='https://kauamoreno.dev/pt-br/p/o-retorno-do-bislacha/'>
+<link rel='canonical' href='http://localhost:1313/pt-br/p/o-retorno-do-bislacha/'>
 
-<link rel="stylesheet" href="/scss/style.min.663803bebe609202d5b39d848f2d7c2dc8b598a2d879efa079fa88893d29c49c.css"><meta property='og:title' content="O retorno do Bislacha">
+<link rel="stylesheet" href="/scss/style.min.cafceab80bd9c57d34a3bee9b2e67b69b7a7589ed7125f09789bb7326211e718.css"><meta property='og:title' content="O retorno do Bislacha">
 <meta property='og:description' content="Write-up do desafio envolvendo análise de imagem, decodificação Base64, exploração de controle de acesso e escalonamento de privilégios até o painel administrativo.">
-<meta property='og:url' content='https://kauamoreno.dev/pt-br/p/o-retorno-do-bislacha/'>
+<meta property='og:url' content='http://localhost:1313/pt-br/p/o-retorno-do-bislacha/'>
 <meta property='og:site_name' content='Moreno&#39;s Blog'>
-<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='CTF' /><meta property='article:tag' content='Write-Up' /><meta property='article:published_time' content='2025-11-21T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2025-11-21T00:00:00&#43;00:00'/><meta property='og:image' content='https://kauamoreno.dev/p/the-return-of-bislacha/cover.jpg' />
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:tag' content='CTF' /><meta property='article:tag' content='Write-Up' /><meta property='article:published_time' content='2025-11-21T00:00:00&#43;00:00'/><meta property='article:modified_time' content='2025-11-21T00:00:00&#43;00:00'/><meta property='og:image' content='http://localhost:1313/p/the-return-of-bislacha/cover.jpg' />
 <meta name="twitter:title" content="O retorno do Bislacha">
 <meta name="twitter:description" content="Write-up do desafio envolvendo análise de imagem, decodificação Base64, exploração de controle de acesso e escalonamento de privilégios até o painel administrativo."><meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content='https://kauamoreno.dev/p/the-return-of-bislacha/cover.jpg' />
+    <meta name="twitter:image" content='http://localhost:1313/p/the-return-of-bislacha/cover.jpg' />
     <link rel="shortcut icon" href="/favicon.ico" />
 
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFE91XY591"></script>
       <script>
         var doNotTrack = false;
-        if ( false ) {
+        if ( true ) {
           var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
           var doNotTrack = (dnt == "1" || dnt == "yes");
         }
@@ -73,7 +73,7 @@
                     
                     
                         
-                        <img src="/img/avatar1_hu_5bc485d3fd6bac12.png" width="300"
+                        <img src="/img/avatar1_hu_d90b0b0431cbd18b.png" width="300"
                             height="300" class="site-logo" loading="lazy" alt="Avatar">
                     
                 
@@ -228,9 +228,9 @@
 
                             <select name="language" title="language" onchange="window.location.href = this.selectedOptions[0].value">
                                 
-                                    <option value="https://kauamoreno.dev/" >English</option>
+                                    <option value="http://localhost:1313/" >English</option>
                                 
-                                    <option value="https://kauamoreno.dev/pt-br/" selected>Português (Brasil)</option>
+                                    <option value="http://localhost:1313/pt-br/" selected>Português (Brasil)</option>
                                 
                             </select>
                         </li>
@@ -310,8 +310,8 @@
     <header class="article-header">
         <div class="article-image">
             <a href="/pt-br/p/o-retorno-do-bislacha/">
-                <img src="/p/the-return-of-bislacha/cover_hu_5c85e2b95c1f7303.jpg"
-                        srcset="/p/the-return-of-bislacha/cover_hu_5c85e2b95c1f7303.jpg 800w, /p/the-return-of-bislacha/cover_hu_6a376049fee581f1.jpg 1600w"
+                <img src="/p/the-return-of-bislacha/cover_hu_75aab324249a6df1.jpg"
+                        srcset="/p/the-return-of-bislacha/cover_hu_75aab324249a6df1.jpg 800w, /p/the-return-of-bislacha/cover_hu_dbe101220e9813fc.jpg 1600w"
                         width="800" 
                         height="371" 
                         loading="lazy"
@@ -325,7 +325,7 @@
     
     <header class="article-category">
         
-            <a href="/pt-br/categories/ctf/" style="background-color: #2a9d8f; color: #fff;">
+            <a href="/pt-br/categories/test/" style="background-color: #2a9d8f; color: #fff;">
                 CTF
             </a>
         
@@ -397,7 +397,7 @@
 
             <div>
                 
-                    <a href="https://kauamoreno.dev/p/the-return-of-bislacha/" class="link">English</a>
+                    <a href="http://localhost:1313/p/the-return-of-bislacha/" class="link">English</a>
                 
             </div>
         </footer>
@@ -416,7 +416,7 @@
 </h3><p><img src="/p/the-return-of-bislacha/img/reconhecimento.png"
 	width="1920"
 	height="446"
-	srcset="/p/the-return-of-bislacha/img/reconhecimento_hu_3bd5939bc644c5aa.png 480w, /p/the-return-of-bislacha/img/reconhecimento_hu_b874b8c3ca9067cd.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/reconhecimento_hu_905c6352cba44569.png 480w, /p/the-return-of-bislacha/img/reconhecimento_hu_78a1276eaeefe6c7.png 1024w"
 	loading="lazy"
 	
 		alt="Reconhecimento"
@@ -432,7 +432,7 @@ Para testar o funcionamento do sistema de login, iniciei com um teste de SQL Inj
 <p><img src="/p/the-return-of-bislacha/img/request.png"
 	width="277"
 	height="169"
-	srcset="/p/the-return-of-bislacha/img/request_hu_86599f2bc399c1d5.png 480w, /p/the-return-of-bislacha/img/request_hu_3d274f13e6757a38.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/request_hu_9432d62d22f64684.png 480w, /p/the-return-of-bislacha/img/request_hu_39b86c653a6c8350.png 1024w"
 	loading="lazy"
 	
 		alt="Request"
@@ -454,7 +454,7 @@ Para testar o funcionamento do sistema de login, iniciei com um teste de SQL Inj
 <p><img src="/p/the-return-of-bislacha/img/hexedit-login.png"
 	width="699"
 	height="227"
-	srcset="/p/the-return-of-bislacha/img/hexedit-login_hu_b36397e608a9c685.png 480w, /p/the-return-of-bislacha/img/hexedit-login_hu_92eb3e2f9187647a.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/hexedit-login_hu_9970e9425560513b.png 480w, /p/the-return-of-bislacha/img/hexedit-login_hu_62b87e75542092c9.png 1024w"
 	loading="lazy"
 	
 		alt="Hexedit Login"
@@ -477,7 +477,7 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
 </h3><p><img src="/p/the-return-of-bislacha/img/logado.png"
 	width="872"
 	height="389"
-	srcset="/p/the-return-of-bislacha/img/logado_hu_1e2a8f11e2e22e46.png 480w, /p/the-return-of-bislacha/img/logado_hu_55277c56285b6463.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/logado_hu_173eb52ed37e87bc.png 480w, /p/the-return-of-bislacha/img/logado_hu_bd1fe9ade118288.png 1024w"
 	loading="lazy"
 	
 		alt="Logado"
@@ -492,7 +492,7 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
 <p><img src="/p/the-return-of-bislacha/img/bislacha.png"
 	width="424"
 	height="103"
-	srcset="/p/the-return-of-bislacha/img/bislacha_hu_c009bb17cd1c590f.png 480w, /p/the-return-of-bislacha/img/bislacha_hu_56f88a00df454c3e.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/bislacha_hu_cdff5c6e3d6e12d2.png 480w, /p/the-return-of-bislacha/img/bislacha_hu_89ab306998aba2e5.png 1024w"
 	loading="lazy"
 	
 		alt="Bislacha"
@@ -508,7 +508,7 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
 </h3><p><img src="/p/the-return-of-bislacha/img/panel.png"
 	width="890"
 	height="399"
-	srcset="/p/the-return-of-bislacha/img/panel_hu_eb4ea0aefe992d0e.png 480w, /p/the-return-of-bislacha/img/panel_hu_d0c10f4be7272ac1.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/panel_hu_237cb0bc3b2be164.png 480w, /p/the-return-of-bislacha/img/panel_hu_8efcb3e9b135775a.png 1024w"
 	loading="lazy"
 	
 		alt="Panel"
@@ -524,7 +524,7 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
 </h3><p><img src="/p/the-return-of-bislacha/img/cookies.png"
 	width="517"
 	height="173"
-	srcset="/p/the-return-of-bislacha/img/cookies_hu_4265a50050d32d3f.png 480w, /p/the-return-of-bislacha/img/cookies_hu_de9b4752a804db96.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/cookies_hu_9a203e32dd0dde1a.png 480w, /p/the-return-of-bislacha/img/cookies_hu_9e435ac4eb78df2b.png 1024w"
 	loading="lazy"
 	
 		alt="Cookies"
@@ -544,7 +544,7 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
 <p><img src="/p/the-return-of-bislacha/img/resolucao.png"
 	width="940"
 	height="386"
-	srcset="/p/the-return-of-bislacha/img/resolucao_hu_ee17fee683cb0fdb.png 480w, /p/the-return-of-bislacha/img/resolucao_hu_9ee23f3ff26343ec.png 1024w"
+	srcset="/p/the-return-of-bislacha/img/resolucao_hu_fc4162e5fbfc4f03.png 480w, /p/the-return-of-bislacha/img/resolucao_hu_bc0b94157656e029.png 1024w"
 	loading="lazy"
 	
 		alt="Resolução"
@@ -604,7 +604,7 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
         
         
             <div class="article-image">
-                <img src="/p/patch/banner.99462ce6434ec0662dde28ccbc0cf3b3_hu_26d4884b5fb56ccd.jpeg" 
+                <img src="/p/patch/banner.99462ce6434ec0662dde28ccbc0cf3b3_hu_b436d51a319b9be.jpeg" 
                         width="250" 
                         height="150" 
                         loading="lazy"
@@ -635,7 +635,9 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
     <section class="copyright">
         &copy; 
         
-        2025 Kauã Moreno
+            2025 - 
+        
+        2026 Kauã Moreno
     </section>
     
     <section class="powerby">
@@ -729,7 +731,7 @@ Decodificando ambos com uso do CyberChef chegamos em:</p>
                 src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
                 
                 >
-            </script><script type="text/javascript" src="/ts/main.a02c933ad9b14187a1ea5d0ed52828310c07adb8b29cea437158f0b49213e852.js" defer></script>
+            </script><script type="text/javascript" src="/ts/main.1214711cc740c5a16b52a90b8f7098ae7bb8c58ebd7793dd6bc648331ec8437f.js" defer></script>
 <script>
     (function () {
         const customFont = document.createElement('link');

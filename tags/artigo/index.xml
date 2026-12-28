@@ -5,7 +5,7 @@
         <link>http://localhost:1313/tags/artigo/</link>
         <description>Recent content in Artigo on Moreno&#39;s Blog</description>
         <generator>Hugo -- gohugo.io</generator>
-        <language>en</language>
+        <language>en-us</language>
         <copyright>Kauã Moreno</copyright>
         <lastBuildDate>Sun, 23 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/artigo/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>Análise do Sistema Oracle HCM sob a Perspectiva de S.I</title>
